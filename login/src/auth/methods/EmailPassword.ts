@@ -8,6 +8,6 @@ export class EmailPasswordLogin {
         });
 
         if (!res.ok) throw new Error("Invalid email or password");
-        return res.json(); // { token: "...", user: {...} }
+        return res.json();
     }
 }

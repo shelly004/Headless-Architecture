@@ -1,10 +1,9 @@
 export class SsoLogin {
     async startSso() {
-        // backend returns URL of IdP login page
         const res = await fetch("/api/sso/start");
         if (!res.ok) throw new Error("SSO start failed");
 
-        const data = await res.json(); // { redirectUrl: "https://..." }
+        const data = await res.json(); 
         window.location.href = data.redirectUrl;
     }
 
@@ -16,6 +15,6 @@ export class SsoLogin {
         });
 
         if (!res.ok) throw new Error("SSO failed");
-        return res.json(); // { token, user }
+        return res.json(); 
     }
 }
