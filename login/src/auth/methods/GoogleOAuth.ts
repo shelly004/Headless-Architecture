@@ -7,6 +7,6 @@ export class GoogleOAuthLogin {
         });
 
         if (!res.ok) throw new Error("Google login failed");
-        return res.json(); // { token, user }
+        return res.json(); 
     }
 }

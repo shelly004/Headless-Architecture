@@ -7,7 +7,7 @@ export class OtpLogin {
         });
 
         if (!res.ok) throw new Error("Failed to send OTP");
-        return res.json(); // { message: "OTP sent" }
+        return res.json(); 
     }
 
     async verifyOtp(phoneOrEmail: string, otp: string) {
@@ -18,6 +18,6 @@ export class OtpLogin {
         });
 
         if (!res.ok) throw new Error("Invalid OTP");
-        return res.json(); // { token, user }
+        return res.json(); 
     }
 }
